@@ -1,0 +1,48 @@
+{
+  "id": "generic-coast",
+  "title": "海岸",
+  "description": "海から敵が上陸してくる海岸線（20×15。どの作品でも）",
+  "tags": [
+    "汎用",
+    "海岸"
+  ],
+  "allies": [
+    {
+      "x": 7,
+      "y": 8
+    },
+    {
+      "x": 6,
+      "y": 9
+    },
+    {
+      "x": 6,
+      "y": 7
+    },
+    {
+      "x": 5,
+      "y": 8
+    }
+  ],
+  "enemies": [
+    {
+      "x": 16,
+      "y": 5
+    },
+    {
+      "x": 17,
+      "y": 8
+    },
+    {
+      "x": 16,
+      "y": 11
+    },
+    {
+      "x": 18,
+      "y": 3
+    }
+  ],
+  "category": "generic",
+  "playstyle": "standard",
+  "difficulty": "normal"
+}

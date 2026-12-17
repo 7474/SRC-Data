@@ -1,5 +1,710 @@
 {
+  "format": 1,
   "scenes": [
+    {
+      "id": "gaogaigar-tokyo-bay",
+      "title": "勇者王、東京湾迎撃戦",
+      "description": "東京湾岸に現れたゾンダーロボを、特車二課とＧＧＧが迎え撃つ。ターン 2 に超竜神が駆けつける入門向けの防衛戦。",
+      "category": "starter",
+      "playstyle": "reinforce",
+      "difficulty": "easy",
+      "tags": [
+        "勇者王ガオガイガー",
+        "機動警察パトレイバー",
+        "海岸",
+        "市街地",
+        "増援",
+        "入門"
+      ],
+      "allies": [
+        {
+          "x": 11,
+          "y": 5
+        },
+        {
+          "x": 9,
+          "y": 7
+        },
+        {
+          "x": 13,
+          "y": 7
+        },
+        {
+          "x": 11,
+          "y": 7
+        }
+      ],
+      "enemies": [
+        {
+          "x": 8,
+          "y": 14
+        },
+        {
+          "x": 11,
+          "y": 15
+        },
+        {
+          "x": 14,
+          "y": 14
+        },
+        {
+          "x": 6,
+          "y": 13
+        }
+      ],
+      "titles": [
+        "GSCデータパック/ロボ/勇者王ガオガイガー",
+        "GSCデータパック/ロボ/機動警察パトレイバー"
+      ],
+      "units": {
+        "allies": [
+          {
+            "unit": "ガオガイガー",
+            "pilot": "獅子王凱",
+            "level": 15,
+            "x": 11,
+            "y": 6
+          },
+          {
+            "unit": "イングラム１号機",
+            "pilot": "泉野明",
+            "level": 15,
+            "x": 9,
+            "y": 8
+          },
+          {
+            "unit": "イングラム２号機",
+            "pilot": "太田功",
+            "level": 15,
+            "x": 13,
+            "y": 8
+          }
+        ],
+        "enemies": [
+          {
+            "unit": "ＥＩ－０２",
+            "pilot": "ゾンダー(ザコ)",
+            "level": 16,
+            "x": 8,
+            "y": 13
+          },
+          {
+            "unit": "ＥＩ－０３",
+            "pilot": "ゾンダー(ザコ)",
+            "level": 16,
+            "x": 14,
+            "y": 13
+          },
+          {
+            "unit": "ＥＩ－０４",
+            "pilot": "ゾンダーメタル(ザコ)",
+            "level": 18,
+            "x": 11,
+            "y": 15,
+            "bossRank": 0
+          }
+        ]
+      },
+      "talk": {
+        "opening": [
+          {
+            "speaker": "泉野明",
+            "text": "湾岸地区に大型の不明機が上陸！ 特車二課、これより迎撃します！"
+          },
+          {
+            "speaker": "獅子王凱",
+            "text": "ゾンダーか！ 街には一歩も入れさせない……行くぞ、ガオガイガー！"
+          }
+        ],
+        "victory": [
+          {
+            "speaker": "獅子王凱",
+            "text": "よし、ゾンダーは撃退した！ 特車二課のみんな、助かったぜ！"
+          },
+          {
+            "speaker": "泉野明",
+            "text": "こちらこそ！ さすが勇者王ですね！"
+          }
+        ],
+        "defeat": [
+          {
+            "speaker": "獅子王凱",
+            "text": "くそっ……街を守りきれなかったか……"
+          }
+        ]
+      },
+      "goal": {
+        "kind": "annihilate"
+      },
+      "loss": {
+        "kind": "unit",
+        "target": "獅子王凱"
+      },
+      "events": [
+        {
+          "trigger": "turn",
+          "turn": 2,
+          "side": "味方",
+          "allies": [
+            {
+              "unit": "超竜神",
+              "pilot": "超竜神",
+              "level": 15,
+              "x": 11,
+              "y": 3
+            }
+          ],
+          "talk": [
+            {
+              "speaker": "超竜神",
+              "text": "お待たせしました、凱兄ちゃん！ 超竜神、戦線に加わります！"
+            },
+            {
+              "speaker": "獅子王凱",
+              "text": "頼んだぜ、超竜神！ 一気に押し返すぞ！"
+            }
+          ]
+        },
+        {
+          "trigger": "attack",
+          "unit": "獅子王凱",
+          "target": "ゾンダーメタル(ザコ)",
+          "talk": [
+            {
+              "speaker": "獅子王凱",
+              "text": "勇気があれば、どんな闇だって打ち砕ける！"
+            }
+          ]
+        }
+      ],
+      "map": "maps/gaogaigar-tokyo-bay.map"
+    },
+    {
+      "id": "seed-heliopolis",
+      "title": "ヘリオポリス脱出戦",
+      "description": "襲撃を受ける資源コロニーから宇宙ドック（20,9）へ脱出する。目標マスへの「到達」を勝利条件にした突破戦のお手本。",
+      "category": "starter",
+      "playstyle": "reach",
+      "difficulty": "normal",
+      "tags": [
+        "機動戦士ガンダムＳＥＥＤ",
+        "機動戦士ガンダム００",
+        "コロニー",
+        "到達",
+        "入門"
+      ],
+      "allies": [
+        {
+          "x": 3,
+          "y": 9
+        },
+        {
+          "x": 4,
+          "y": 8
+        },
+        {
+          "x": 4,
+          "y": 10
+        },
+        {
+          "x": 5,
+          "y": 9
+        }
+      ],
+      "enemies": [
+        {
+          "x": 13,
+          "y": 8
+        },
+        {
+          "x": 13,
+          "y": 10
+        },
+        {
+          "x": 16,
+          "y": 9
+        },
+        {
+          "x": 15,
+          "y": 7
+        }
+      ],
+      "titles": [
+        "GSCデータパック/ロボ/機動戦士ガンダムＳＥＥＤ",
+        "GSCデータパック/ロボ/機動戦士ガンダム００ 1st season"
+      ],
+      "units": {
+        "allies": [
+          {
+            "unit": "ストライクガンダム",
+            "pilot": "キラ＝ヤマト",
+            "level": 18,
+            "x": 3,
+            "y": 9
+          },
+          {
+            "unit": "メビウス＜ゼロ＞",
+            "pilot": "ムウ＝ラ＝フラガ",
+            "level": 18,
+            "x": 4,
+            "y": 7
+          },
+          {
+            "unit": "ガンダムエクシア",
+            "pilot": "刹那＝Ｆ＝セイエイ",
+            "level": 18,
+            "x": 4,
+            "y": 11
+          }
+        ],
+        "enemies": [
+          {
+            "unit": "イージスガンダム(ＭＳ)",
+            "pilot": "アスラン＝ザラ",
+            "level": 20,
+            "x": 16,
+            "y": 9,
+            "bossRank": 0
+          },
+          {
+            "unit": "デュエルガンダム",
+            "pilot": "イザーク＝ジュール",
+            "level": 19,
+            "x": 14,
+            "y": 7
+          },
+          {
+            "unit": "ジン(ＳＥＥＤ)",
+            "pilot": "ザフト兵(ザコ)",
+            "level": 18,
+            "x": 12,
+            "y": 10
+          },
+          {
+            "unit": "ジン(ＳＥＥＤ)",
+            "pilot": "ザフト兵(ザコ)",
+            "level": 18,
+            "x": 14,
+            "y": 11
+          }
+        ]
+      },
+      "talk": {
+        "opening": [
+          {
+            "speaker": "キラ＝ヤマト",
+            "text": "コロニーが崩れる前に、東のドック（20,9）まで抜けなきゃ……！"
+          },
+          {
+            "speaker": "刹那＝Ｆ＝セイエイ",
+            "text": "目標確認。進路上の武装勢力を排除し、突破口を開く。"
+          },
+          {
+            "speaker": "アスラン＝ザラ",
+            "text": "キラ！？ なぜ君が地球軍のモビルスーツに……！"
+          }
+        ],
+        "victory": [
+          {
+            "speaker": "キラ＝ヤマト",
+            "text": "ドックに到達した！ みんな、このまま宇宙へ抜けるよ！"
+          }
+        ],
+        "defeat": [
+          {
+            "speaker": "ムウ＝ラ＝フラガ",
+            "text": "まずい、包囲を抜けきれなかったか……！"
+          }
+        ]
+      },
+      "goal": {
+        "kind": "reach",
+        "x": 20,
+        "y": 9
+      },
+      "loss": {
+        "kind": "unit",
+        "target": "キラ＝ヤマト"
+      },
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "キラ＝ヤマト",
+          "target": "アスラン＝ザラ",
+          "talk": [
+            {
+              "speaker": "キラ＝ヤマト",
+              "text": "アスラン、退いてくれ！ 僕はみんなを守りたいだけなんだ！"
+            },
+            {
+              "speaker": "アスラン＝ザラ",
+              "text": "キラ、君こそなぜ戦うんだ……！"
+            }
+          ]
+        },
+        {
+          "trigger": "turn",
+          "turn": 3,
+          "side": "味方",
+          "allies": [
+            {
+              "unit": "ガンダムデュナメス",
+              "pilot": "ロックオン＝ストラトス",
+              "level": 18,
+              "x": 2,
+              "y": 9
+            }
+          ],
+          "talk": [
+            {
+              "speaker": "ロックオン＝ストラトス",
+              "text": "狙い撃つぜ！ 刹那、後ろは任せろ！"
+            }
+          ]
+        }
+      ],
+      "map": "maps/seed-heliopolis.map"
+    },
+    {
+      "id": "ultraman-tokusatsu",
+      "title": "怪獣迎撃・科学特捜隊防衛線",
+      "description": "山あいの川を越えて市街地へ迫る怪獣軍団を、ウルトラマンとウルトラセブンが 5 ターン食い止める防衛戦のお手本。",
+      "category": "starter",
+      "playstyle": "defend",
+      "difficulty": "normal",
+      "tags": [
+        "ウルトラマン",
+        "ウルトラセブン",
+        "特撮",
+        "市街地",
+        "防衛",
+        "入門"
+      ],
+      "allies": [
+        {
+          "x": 9,
+          "y": 12
+        },
+        {
+          "x": 11,
+          "y": 12
+        },
+        {
+          "x": 10,
+          "y": 11
+        }
+      ],
+      "enemies": [
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 13,
+          "y": 6
+        },
+        {
+          "x": 10,
+          "y": 7
+        }
+      ],
+      "titles": [
+        "GSCデータパック/ロボ/ウルトラマン",
+        "GSCデータパック/ロボ/ウルトラセブン"
+      ],
+      "units": {
+        "allies": [
+          {
+            "unit": "ウルトラマン(初代)",
+            "pilot": "ハヤタ＝シン",
+            "level": 25,
+            "x": 9,
+            "y": 12
+          },
+          {
+            "unit": "ウルトラセブン",
+            "pilot": "モロボシ＝ダン",
+            "level": 25,
+            "x": 11,
+            "y": 12
+          },
+          {
+            "unit": "カプセル怪獣ウインダム",
+            "pilot": "カプセル怪獣ウインダム",
+            "level": 25,
+            "x": 10,
+            "y": 11
+          }
+        ],
+        "enemies": [
+          {
+            "unit": "宇宙忍者バルタン星人",
+            "pilot": "宇宙忍者バルタン星人(汎用)",
+            "level": 27,
+            "x": 10,
+            "y": 5,
+            "bossRank": 0
+          },
+          {
+            "unit": "どくろ怪獣レッドキング",
+            "pilot": "強豪怪獣(ウルトラマン)(汎用)",
+            "level": 26,
+            "x": 7,
+            "y": 6
+          },
+          {
+            "unit": "宇宙怪獣エレキング",
+            "pilot": "強豪怪獣(セブン)(汎用)",
+            "level": 26,
+            "x": 13,
+            "y": 6
+          },
+          {
+            "unit": "宇宙怪獣ベムラー",
+            "pilot": "怪獣(ウルトラマン)(ザコ)",
+            "level": 25,
+            "x": 10,
+            "y": 7
+          }
+        ]
+      },
+      "talk": {
+        "opening": [
+          {
+            "speaker": "ハヤタ＝シン",
+            "text": "怪獣たちが市街地へ迫っている！ 住民の避難が終わる 5 ターン、この防衛線を守り抜くぞ！"
+          },
+          {
+            "speaker": "モロボシ＝ダン",
+            "text": "了解した！ ウインダム、前線を支えてくれ！"
+          }
+        ],
+        "victory": [
+          {
+            "speaker": "ハヤタ＝シン",
+            "text": "住民の避難が完了した！ 街を守りきったぞ！"
+          }
+        ],
+        "defeat": [
+          {
+            "speaker": "モロボシ＝ダン",
+            "text": "しまった、防衛線が突破されたか……！"
+          }
+        ]
+      },
+      "goal": {
+        "kind": "survive",
+        "turns": 5
+      },
+      "loss": {
+        "kind": "annihilate"
+      },
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "ハヤタ＝シン",
+          "target": "宇宙忍者バルタン星人(汎用)",
+          "talk": [
+            {
+              "speaker": "ハヤタ＝シン",
+              "text": "バルタン星人……地球を侵略させるわけにはいかない！"
+            }
+          ]
+        }
+      ],
+      "map": "maps/ultraman-tokusatsu.map"
+    },
+    {
+      "id": "touhou-hakurei",
+      "title": "紅霧異変・博麗神社前",
+      "description": "紅い霧に包まれた幻想郷の参道で、霊夢・魔理沙と特別課外活動部が紅魔館の面々と激突する等身大クロスオーバー。",
+      "category": "starter",
+      "playstyle": "boss",
+      "difficulty": "normal",
+      "tags": [
+        "東方Project",
+        "ペルソナ３",
+        "等身大",
+        "森",
+        "ボス",
+        "入門"
+      ],
+      "allies": [
+        {
+          "x": 9,
+          "y": 13
+        },
+        {
+          "x": 11,
+          "y": 13
+        },
+        {
+          "x": 8,
+          "y": 14
+        },
+        {
+          "x": 12,
+          "y": 14
+        }
+      ],
+      "enemies": [
+        {
+          "x": 10,
+          "y": 5
+        },
+        {
+          "x": 8,
+          "y": 7
+        },
+        {
+          "x": 12,
+          "y": 7
+        },
+        {
+          "x": 10,
+          "y": 8
+        }
+      ],
+      "titles": [
+        "GSCデータパック/拡張/東方Project",
+        "GSCデータパック/拡張/ペルソナ３"
+      ],
+      "units": {
+        "allies": [
+          {
+            "unit": "博麗霊夢",
+            "pilot": "博麗霊夢",
+            "level": 24,
+            "x": 9,
+            "y": 13
+          },
+          {
+            "unit": "霧雨魔理沙",
+            "pilot": "霧雨魔理沙",
+            "level": 24,
+            "x": 11,
+            "y": 13
+          },
+          {
+            "unit": "有里湊",
+            "pilot": "有里湊",
+            "level": 24,
+            "x": 8,
+            "y": 14
+          },
+          {
+            "unit": "アイギス(ペルソナ３)",
+            "pilot": "アイギス(ペルソナ３)",
+            "level": 24,
+            "x": 12,
+            "y": 14
+          }
+        ],
+        "enemies": [
+          {
+            "unit": "レミリア＝スカーレット",
+            "pilot": "レミリア＝スカーレット",
+            "level": 27,
+            "x": 10,
+            "y": 5,
+            "bossRank": 0
+          },
+          {
+            "unit": "十六夜咲夜",
+            "pilot": "十六夜咲夜",
+            "level": 26,
+            "x": 8,
+            "y": 7
+          },
+          {
+            "unit": "紅美鈴",
+            "pilot": "紅美鈴",
+            "level": 25,
+            "x": 12,
+            "y": 7
+          },
+          {
+            "unit": "妖精チルノ",
+            "pilot": "妖精チルノ",
+            "level": 24,
+            "x": 10,
+            "y": 8
+          }
+        ]
+      },
+      "talk": {
+        "opening": [
+          {
+            "speaker": "博麗霊夢",
+            "text": "やれやれ、せっかくの参道が紅い霧で台無しじゃない。さっさと片付けるわよ！"
+          },
+          {
+            "speaker": "アイギス(ペルソナ３)",
+            "text": "影時間とは異なる異変を確認しました。皆さんを援護します。"
+          },
+          {
+            "speaker": "レミリア＝スカーレット",
+            "text": "あら、随分とにぎやかなお客様ね。たっぷり遊んであげるわ！"
+          }
+        ],
+        "victory": [
+          {
+            "speaker": "霧雨魔理沙",
+            "text": "へへっ、これで紅い霧も晴れるぜ！"
+          }
+        ],
+        "defeat": [
+          {
+            "speaker": "博麗霊夢",
+            "text": "うう、今日は調子が悪かったみたい……"
+          }
+        ]
+      },
+      "goal": {
+        "kind": "boss",
+        "target": "レミリア＝スカーレット"
+      },
+      "loss": {
+        "kind": "annihilate"
+      },
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "博麗霊夢",
+          "target": "レミリア＝スカーレット",
+          "talk": [
+            {
+              "speaker": "博麗霊夢",
+              "text": "異変の元凶はおとなしく退治されなさい！"
+            },
+            {
+              "speaker": "レミリア＝スカーレット",
+              "text": "巫女風情に私の運命を変えられるかしら？"
+            }
+          ]
+        },
+        {
+          "trigger": "attack",
+          "unit": "霧雨魔理沙",
+          "target": "十六夜咲夜",
+          "talk": [
+            {
+              "speaker": "霧雨魔理沙",
+              "text": "メイド長、派手な弾幕ごっこで行くぜ！"
+            },
+            {
+              "speaker": "十六夜咲夜",
+              "text": "お嬢様の前で無礼は許しませんわ。"
+            }
+          ]
+        }
+      ],
+      "map": "maps/touhou-hakurei.map"
+    },
     {
       "id": "gundam-jaburo",
       "title": "ジャブロー攻防戦",
@@ -212,7 +917,190 @@
           "retreat": true
         }
       ],
+      "category": "starter",
+      "playstyle": "boss",
+      "difficulty": "normal",
       "map": "maps/gundam-jaburo.map"
+    },
+    {
+      "id": "gurren-teppelin",
+      "title": "ダイグレン団、荒野の突破戦",
+      "description": "荒野の渓谷に布陣する螺旋軍の巨艦ダイガンザンを撃破する。グレンラガンとニルヴァーシュが荒野を駆けるボス撃破戦。",
+      "category": "robo",
+      "playstyle": "boss",
+      "difficulty": "normal",
+      "tags": [
+        "天元突破グレンラガン",
+        "交響詩篇エウレカセブン",
+        "荒野",
+        "ボス"
+      ],
+      "allies": [
+        {
+          "x": 3,
+          "y": 9
+        },
+        {
+          "x": 4,
+          "y": 7
+        },
+        {
+          "x": 4,
+          "y": 11
+        },
+        {
+          "x": 5,
+          "y": 9
+        }
+      ],
+      "enemies": [
+        {
+          "x": 18,
+          "y": 8
+        },
+        {
+          "x": 15,
+          "y": 7
+        },
+        {
+          "x": 15,
+          "y": 10
+        },
+        {
+          "x": 13,
+          "y": 8
+        }
+      ],
+      "titles": [
+        "GSCデータパック/ロボ/天元突破グレンラガン",
+        "GSCデータパック/ロボ/交響詩篇エウレカセブン"
+      ],
+      "units": {
+        "allies": [
+          {
+            "unit": "グレンラガン",
+            "pilot": "シモン(グレンラガン)",
+            "level": 28,
+            "x": 4,
+            "y": 9
+          },
+          {
+            "unit": "キングキタン",
+            "pilot": "キタン＝バチカ",
+            "level": 28,
+            "x": 3,
+            "y": 7
+          },
+          {
+            "unit": "ニルヴァーシュtypeZERO",
+            "pilot": "レントン＝サーストン",
+            "level": 28,
+            "x": 4,
+            "y": 11
+          },
+          {
+            "unit": "ターミナスtypeR909",
+            "pilot": "ホランド＝ノヴァク",
+            "level": 28,
+            "x": 5,
+            "y": 8
+          }
+        ],
+        "enemies": [
+          {
+            "unit": "ダイガンザン",
+            "pilot": "怒涛のチミルフ",
+            "level": 30,
+            "x": 18,
+            "y": 8,
+            "bossRank": 0
+          },
+          {
+            "unit": "エンキ",
+            "pilot": "獣人ヴィラル",
+            "level": 29,
+            "x": 15,
+            "y": 7
+          },
+          {
+            "unit": "螺旋軍ダイガン級ガンメン",
+            "pilot": "獣人(ザコ)",
+            "level": 28,
+            "x": 14,
+            "y": 10
+          },
+          {
+            "unit": "螺旋軍ダイガン級ガンメン",
+            "pilot": "獣人(ザコ)",
+            "level": 28,
+            "x": 16,
+            "y": 11
+          }
+        ]
+      },
+      "talk": {
+        "opening": [
+          {
+            "speaker": "シモン(グレンラガン)",
+            "text": "目の前のダイガンザンをぶち抜けば道は開ける！ 行くぞ、みんな！"
+          },
+          {
+            "speaker": "レントン＝サーストン",
+            "text": "波は来てる！ ニルヴァーシュ、シモンたちと一緒に駆け抜けよう！"
+          },
+          {
+            "speaker": "怒涛のチミルフ",
+            "text": "ぬうぅん！ 地上這う虫けらども、まとめて踏み潰してくれるわ！"
+          }
+        ],
+        "victory": [
+          {
+            "speaker": "シモン(グレンラガン)",
+            "text": "やったぜ！ 俺たちのドリルは天を突くドリルだ！"
+          }
+        ],
+        "defeat": [
+          {
+            "speaker": "ホランド＝ノヴァク",
+            "text": "ちっ、押されすぎた……一度態勢を立て直すぞ！"
+          }
+        ]
+      },
+      "goal": {
+        "kind": "boss",
+        "target": "怒涛のチミルフ"
+      },
+      "loss": {
+        "kind": "annihilate"
+      },
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "シモン(グレンラガン)",
+          "target": "獣人ヴィラル",
+          "talk": [
+            {
+              "speaker": "獣人ヴィラル",
+              "text": "また会ったな、人間の小僧！ 今日こそ決着をつけてやる！"
+            },
+            {
+              "speaker": "シモン(グレンラガン)",
+              "text": "何度来ても同じだ！ 俺はもう迷わない！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "怒涛のチミルフ",
+          "talk": [
+            {
+              "speaker": "怒涛のチミルフ",
+              "text": "ぐおおおっ……馬鹿な、このダイガンザンが……！"
+            }
+          ]
+        }
+      ],
+      "map": "maps/gurren-teppelin.map"
     },
     {
       "id": "mazinger-photon-lab",
@@ -397,6 +1285,40 @@
           }
         ]
       },
+      "category": "robo",
+      "playstyle": "defend",
+      "difficulty": "easy",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "兜甲児",
+          "target": "機械獣用ＡＩ(ザコ)",
+          "talk": [
+            {
+              "speaker": "兜甲児",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "機械獣用ＡＩ(ザコ)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "あしゅら男爵",
+          "talk": [
+            {
+              "speaker": "あしゅら男爵",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "兜甲児",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/mazinger-photon-lab.map"
     },
     {
@@ -511,6 +1433,40 @@
           }
         ]
       },
+      "category": "robo",
+      "playstyle": "boss",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "碇シンジ",
+          "target": "第３使徒サキエル",
+          "talk": [
+            {
+              "speaker": "碇シンジ",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "第３使徒サキエル",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "第３使徒サキエル",
+          "talk": [
+            {
+              "speaker": "第３使徒サキエル",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "碇シンジ",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/eva-tokyo3.map"
     },
     {
@@ -644,6 +1600,40 @@
           }
         ]
       },
+      "category": "robo",
+      "playstyle": "defend",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "流竜馬",
+          "target": "キャプテン(ゲッターロボ)(ザコ)",
+          "talk": [
+            {
+              "speaker": "流竜馬",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "キャプテン(ゲッターロボ)(ザコ)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "ブロッケン伯爵",
+          "talk": [
+            {
+              "speaker": "ブロッケン伯爵",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "流竜馬",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/getter-saotome-lab.map"
     },
     {
@@ -792,6 +1782,40 @@
         ],
         "defeat": []
       },
+      "category": "robo",
+      "playstyle": "standard",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "キリコ＝キュービィー",
+          "target": "ボトムズ乗り(ザコ)",
+          "talk": [
+            {
+              "speaker": "キリコ＝キュービィー",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "ボトムズ乗り(ザコ)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "ランバ＝ラル",
+          "talk": [
+            {
+              "speaker": "ランバ＝ラル",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "キリコ＝キュービィー",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/votoms-udo.map"
     },
     {
@@ -967,6 +1991,40 @@
         ],
         "defeat": []
       },
+      "category": "robo",
+      "playstyle": "defend",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "ロイ＝フォッカー",
+          "target": "ゼントラーディ指揮兵(ザコ)",
+          "talk": [
+            {
+              "speaker": "ロイ＝フォッカー",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "ゼントラーディ指揮兵(ザコ)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "ゼントラーディ指揮兵(ザコ)",
+          "talk": [
+            {
+              "speaker": "ゼントラーディ指揮兵(ザコ)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "ロイ＝フォッカー",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/macross-south-ataria.map"
     },
     {
@@ -1171,6 +2229,9 @@
           "unit": "シャア＝アズナブル"
         }
       ],
+      "category": "robo",
+      "playstyle": "boss",
+      "difficulty": "hard",
       "map": "maps/gundam-a-baoa-qu.map"
     },
     {
@@ -1362,6 +2423,9 @@
           "unit": "スレッガー＝ロウ"
         }
       ],
+      "category": "robo",
+      "playstyle": "boss",
+      "difficulty": "hard",
       "map": "maps/gundam-solomon.map"
     },
     {
@@ -1532,6 +2596,40 @@
         ],
         "defeat": []
       },
+      "category": "robo",
+      "playstyle": "standard",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "カミーユ＝ビダン",
+          "target": "ジェリド＝メサ",
+          "talk": [
+            {
+              "speaker": "カミーユ＝ビダン",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "ジェリド＝メサ",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "ジェリド＝メサ",
+          "talk": [
+            {
+              "speaker": "ジェリド＝メサ",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "カミーユ＝ビダン",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/zgundam-von-braun.map"
     },
     {
@@ -1711,6 +2809,40 @@
         ],
         "defeat": []
       },
+      "category": "robo",
+      "playstyle": "boss",
+      "difficulty": "hard",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "アムロ＝レイ",
+          "target": "シャア＝アズナブル総帥",
+          "talk": [
+            {
+              "speaker": "アムロ＝レイ",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "シャア＝アズナブル総帥",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "シャア＝アズナブル総帥",
+          "talk": [
+            {
+              "speaker": "シャア＝アズナブル総帥",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "アムロ＝レイ",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/cca-axis.map"
     },
     {
@@ -1801,20 +2933,6 @@
             "level": 40,
             "x": 18,
             "y": 7
-          },
-          {
-            "unit": "ＶＦ－１Ｊバトロイド(マックス)",
-            "pilot": "マクシミリアン＝ジーナス",
-            "level": 40,
-            "x": 14,
-            "y": 10
-          },
-          {
-            "unit": "ＶＦ－１Ｊバトロイド(輝)",
-            "pilot": "一条輝",
-            "level": 40,
-            "x": 15,
-            "y": 12
           }
         ],
         "enemies": [
@@ -1850,14 +2968,6 @@
             "text": "あの青いバルキリー……今日こそ私が落としてみせる。"
           },
           {
-            "speaker": "マクシミリアン＝ジーナス",
-            "text": "またあのクァドランか。……きれいな動きだな。左は僕が！"
-          },
-          {
-            "speaker": "一条輝",
-            "text": "マックス、見とれてる場合か！ 俺は右を抑える！"
-          },
-          {
             "speaker": "コウ＝ウラキ",
             "text": "ガトー！ 今度こそ、行かせない！"
           }
@@ -1870,6 +2980,40 @@
         ],
         "defeat": []
       },
+      "category": "robo",
+      "playstyle": "boss",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "コウ＝ウラキ",
+          "target": "アナベル＝ガトー",
+          "talk": [
+            {
+              "speaker": "コウ＝ウラキ",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "アナベル＝ガトー",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "アナベル＝ガトー",
+          "talk": [
+            {
+              "speaker": "アナベル＝ガトー",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "コウ＝ウラキ",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/gundam0083-review.map"
     },
     {
@@ -2001,7 +3145,245 @@
         ],
         "defeat": []
       },
+      "category": "robo",
+      "playstyle": "reinforce",
+      "difficulty": "hard",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "タカヤ＝ノリコ",
+          "target": "艦艇クラス宇宙怪獣(ザコ)",
+          "talk": [
+            {
+              "speaker": "タカヤ＝ノリコ",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "艦艇クラス宇宙怪獣(ザコ)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "艦艇クラス宇宙怪獣(ザコ)",
+          "talk": [
+            {
+              "speaker": "艦艇クラス宇宙怪獣(ザコ)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "タカヤ＝ノリコ",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/gunbuster-space-monsters.map"
+    },
+    {
+      "id": "fe-sengoku-castle",
+      "title": "古戦場・砦の防衛戦",
+      "description": "川の二本の橋と森を挟み、烈火の三領主と真田幸村が織田軍・黒い牙の進軍を城砦で迎え撃つ王道ファンタジー戦術マップ。",
+      "category": "human",
+      "playstyle": "reinforce",
+      "difficulty": "normal",
+      "tags": [
+        "ファイアーエムブレム烈火の剣",
+        "戦国無双",
+        "等身大",
+        "城",
+        "防衛",
+        "増援"
+      ],
+      "allies": [
+        {
+          "x": 10,
+          "y": 13
+        },
+        {
+          "x": 12,
+          "y": 13
+        },
+        {
+          "x": 11,
+          "y": 12
+        },
+        {
+          "x": 9,
+          "y": 14
+        }
+      ],
+      "enemies": [
+        {
+          "x": 11,
+          "y": 4
+        },
+        {
+          "x": 8,
+          "y": 6
+        },
+        {
+          "x": 14,
+          "y": 6
+        },
+        {
+          "x": 6,
+          "y": 7
+        },
+        {
+          "x": 16,
+          "y": 7
+        }
+      ],
+      "titles": [
+        "GSCデータパック/拡張/ファイアーエムブレム烈火の剣",
+        "GSCデータパック/拡張/戦国無双"
+      ],
+      "units": {
+        "allies": [
+          {
+            "unit": "エリウッド(烈火)",
+            "pilot": "エリウッド(烈火)",
+            "level": 20,
+            "x": 11,
+            "y": 13
+          },
+          {
+            "unit": "リン(烈火)",
+            "pilot": "リン(烈火)",
+            "level": 20,
+            "x": 9,
+            "y": 12
+          },
+          {
+            "unit": "ヘクトル(烈火)",
+            "pilot": "ヘクトル(烈火)",
+            "level": 20,
+            "x": 13,
+            "y": 12
+          },
+          {
+            "unit": "真田幸村(無双)",
+            "pilot": "真田幸村(無双)",
+            "level": 20,
+            "x": 11,
+            "y": 11
+          }
+        ],
+        "enemies": [
+          {
+            "unit": "大名武将・刀(戦国無双)",
+            "pilot": "織田信長(無双)",
+            "level": 23,
+            "x": 11,
+            "y": 4,
+            "bossRank": 0
+          },
+          {
+            "unit": "明智光秀(無双)",
+            "pilot": "明智光秀(無双)",
+            "level": 22,
+            "x": 8,
+            "y": 6
+          },
+          {
+            "unit": "鎧武将・刀(戦国無双)",
+            "pilot": "足軽(戦国無双・強)(ザコ)",
+            "level": 21,
+            "x": 14,
+            "y": 6
+          },
+          {
+            "unit": "ソードマスター(烈火)",
+            "pilot": "黒い牙(烈火)(ザコ)",
+            "level": 21,
+            "x": 6,
+            "y": 7
+          },
+          {
+            "unit": "ジェネラル(烈火)",
+            "pilot": "黒い牙(烈火)(ザコ)",
+            "level": 21,
+            "x": 16,
+            "y": 7
+          }
+        ]
+      },
+      "talk": {
+        "opening": [
+          {
+            "speaker": "エリウッド(烈火)",
+            "text": "川にかかる二本の橋が要だ。森と砦を活かして陣形を崩さず迎え撃とう！"
+          },
+          {
+            "speaker": "真田幸村(無双)",
+            "text": "異国の若武者たちよ、この真田幸村が先陣を切ろう！"
+          },
+          {
+            "speaker": "織田信長(無双)",
+            "text": "是非もなし……この砦、一息に踏み潰してくれよう。"
+          }
+        ],
+        "victory": [
+          {
+            "speaker": "ヘクトル(烈火)",
+            "text": "ふぅ、やりごたえのある戦だったぜ！ 砦は守り抜いたな！"
+          }
+        ],
+        "defeat": [
+          {
+            "speaker": "エリウッド(烈火)",
+            "text": "すまない……砦を守りきれなかった……"
+          }
+        ]
+      },
+      "goal": {
+        "kind": "boss",
+        "target": "織田信長(無双)"
+      },
+      "loss": {
+        "kind": "unit",
+        "target": "エリウッド(烈火)"
+      },
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "真田幸村(無双)",
+          "target": "織田信長(無双)",
+          "talk": [
+            {
+              "speaker": "真田幸村(無双)",
+              "text": "第六天魔王・織田信長！ 日ノ本一の兵の槍、受けてみよ！"
+            },
+            {
+              "speaker": "織田信長(無双)",
+              "text": "ほう、威勢の良い若造よ。面白い！"
+            }
+          ]
+        },
+        {
+          "trigger": "turn",
+          "turn": 3,
+          "side": "味方",
+          "allies": [
+            {
+              "unit": "エルク(烈火)",
+              "pilot": "エルク(烈火)",
+              "level": 20,
+              "x": 11,
+              "y": 15
+            }
+          ],
+          "talk": [
+            {
+              "speaker": "エルク(烈火)",
+              "text": "遅れました！ 後方から魔道で援護します！"
+            }
+          ]
+        }
+      ],
+      "map": "maps/fe-sengoku-castle.map"
     },
     {
       "id": "dbz-namek",
@@ -2082,20 +3464,6 @@
             "y": 9
           },
           {
-            "unit": "孫悟飯(少年)",
-            "pilot": "孫悟飯(少年)",
-            "level": 27,
-            "x": 5,
-            "y": 11
-          },
-          {
-            "unit": "クリリン(ＤＢＺ)",
-            "pilot": "クリリン(ＤＢＺ)",
-            "level": 27,
-            "x": 3,
-            "y": 12
-          },
-          {
             "unit": "勇者ダイ",
             "pilot": "勇者ダイ",
             "level": 27,
@@ -2170,6 +3538,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "hard",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "孫悟空(ＤＢＺ)",
+          "target": "フリーザ(ＤＢＺ)",
+          "talk": [
+            {
+              "speaker": "孫悟空(ＤＢＺ)",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "フリーザ(ＤＢＺ)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "フリーザ(ＤＢＺ)",
+          "talk": [
+            {
+              "speaker": "フリーザ(ＤＢＺ)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "孫悟空(ＤＢＺ)",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/dbz-namek.map"
     },
     {
@@ -2331,6 +3733,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "easy",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "クラウド＝ストライフ",
+          "target": "ＦＦ７ボス(汎用)",
+          "talk": [
+            {
+              "speaker": "クラウド＝ストライフ",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "ＦＦ７ボス(汎用)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "ＦＦ７ボス(汎用)",
+          "talk": [
+            {
+              "speaker": "ＦＦ７ボス(汎用)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "クラウド＝ストライフ",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/ff7-reactor.map"
     },
     {
@@ -2530,6 +3966,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "緋村剣心",
+          "target": "志々雄真実",
+          "talk": [
+            {
+              "speaker": "緋村剣心",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "志々雄真実",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "志々雄真実",
+          "talk": [
+            {
+              "speaker": "志々雄真実",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "緋村剣心",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/rk-kyoto.map"
     },
     {
@@ -2707,6 +4177,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "hard",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "空条承太郎",
+          "target": "ディオ＝ブランドー(第三部)",
+          "talk": [
+            {
+              "speaker": "空条承太郎",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "ディオ＝ブランドー(第三部)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "ディオ＝ブランドー(第三部)",
+          "talk": [
+            {
+              "speaker": "ディオ＝ブランドー(第三部)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "空条承太郎",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/jojo-cairo.map"
     },
     {
@@ -2881,6 +4385,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "hard",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "勇者アレル",
+          "target": "魔王バラモス(汎用)",
+          "talk": [
+            {
+              "speaker": "勇者アレル",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "魔王バラモス(汎用)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "魔王バラモス(汎用)",
+          "talk": [
+            {
+              "speaker": "魔王バラモス(汎用)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "勇者アレル",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/dq3-baramos.map"
     },
     {
@@ -3081,6 +4619,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "勇者ダイ",
+          "target": "氷炎将軍フレイザード",
+          "talk": [
+            {
+              "speaker": "勇者ダイ",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "氷炎将軍フレイザード",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "氷炎将軍フレイザード",
+          "talk": [
+            {
+              "speaker": "氷炎将軍フレイザード",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "勇者ダイ",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/dai-balgy.map"
     },
     {
@@ -3287,6 +4859,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "standard",
+      "difficulty": "easy",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "ゲゲゲの鬼太郎",
+          "target": "見上げ入道(鬼太郎)",
+          "talk": [
+            {
+              "speaker": "ゲゲゲの鬼太郎",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "見上げ入道(鬼太郎)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "見上げ入道(鬼太郎)",
+          "talk": [
+            {
+              "speaker": "見上げ入道(鬼太郎)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "ゲゲゲの鬼太郎",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/kitaro-yokai.map"
     },
     {
@@ -3427,6 +5033,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "hard",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "時の勇者リンク(時のオカリナ)",
+          "target": "ガノンドロフ(時のオカリナ)",
+          "talk": [
+            {
+              "speaker": "時の勇者リンク(時のオカリナ)",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "ガノンドロフ(時のオカリナ)",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "ガノンドロフ(時のオカリナ)",
+          "talk": [
+            {
+              "speaker": "ガノンドロフ(時のオカリナ)",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "時の勇者リンク(時のオカリナ)",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/zelda-ganon.map"
     },
     {
@@ -3582,6 +5222,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "standard",
+      "difficulty": "normal",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "隆(ＳＴＦ)",
+          "target": "帝王サガット",
+          "talk": [
+            {
+              "speaker": "隆(ＳＴＦ)",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "帝王サガット",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "帝王サガット",
+          "talk": [
+            {
+              "speaker": "帝王サガット",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "隆(ＳＴＦ)",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/sf-ayutthaya.map"
     },
     {
@@ -3748,6 +5422,40 @@
         ],
         "defeat": []
       },
+      "category": "human",
+      "playstyle": "boss",
+      "difficulty": "hard",
+      "events": [
+        {
+          "trigger": "attack",
+          "unit": "衛宮士郎",
+          "target": "英霊ヘラクレス",
+          "talk": [
+            {
+              "speaker": "衛宮士郎",
+              "text": "ここで食い止める……全力で行くぞ！"
+            },
+            {
+              "speaker": "英霊ヘラクレス",
+              "text": "ほう、面白い。受けて立ってやろう！"
+            }
+          ]
+        },
+        {
+          "trigger": "destroyed",
+          "unit": "英霊ヘラクレス",
+          "talk": [
+            {
+              "speaker": "英霊ヘラクレス",
+              "text": "くっ……ここまでとは……！"
+            },
+            {
+              "speaker": "衛宮士郎",
+              "text": "やった……押し切ったぞ！"
+            }
+          ]
+        }
+      ],
       "map": "maps/fate-einzbern.map"
     },
     {
@@ -3794,6 +5502,9 @@
           "y": 9
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-wasteland.map"
     },
     {
@@ -3840,6 +5551,9 @@
           "y": 3
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-coast.map"
     },
     {
@@ -3886,6 +5600,9 @@
           "y": 8
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-city.map"
     },
     {
@@ -3932,6 +5649,9 @@
           "y": 8
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-mountain-pass.map"
     },
     {
@@ -3978,6 +5698,9 @@
           "y": 9
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-space.map"
     },
     {
@@ -4024,6 +5747,9 @@
           "y": 9
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-asteroids.map"
     },
     {
@@ -4071,6 +5797,9 @@
           "y": 9
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-colony.map"
     },
     {
@@ -4117,6 +5846,9 @@
           "y": 9
         }
       ],
+      "category": "generic",
+      "playstyle": "standard",
+      "difficulty": "normal",
       "map": "maps/generic-moon.map"
     }
   ]
