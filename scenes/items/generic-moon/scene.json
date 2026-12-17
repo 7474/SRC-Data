@@ -1,0 +1,48 @@
+{
+  "id": "generic-moon",
+  "title": "月面",
+  "description": "クレーターの点在する月の大地（20×15。どの作品でも）",
+  "tags": [
+    "汎用",
+    "月面"
+  ],
+  "allies": [
+    {
+      "x": 3,
+      "y": 7
+    },
+    {
+      "x": 3,
+      "y": 8
+    },
+    {
+      "x": 2,
+      "y": 6
+    },
+    {
+      "x": 2,
+      "y": 9
+    }
+  ],
+  "enemies": [
+    {
+      "x": 17,
+      "y": 7
+    },
+    {
+      "x": 18,
+      "y": 8
+    },
+    {
+      "x": 18,
+      "y": 6
+    },
+    {
+      "x": 19,
+      "y": 9
+    }
+  ],
+  "category": "generic",
+  "playstyle": "standard",
+  "difficulty": "normal"
+}

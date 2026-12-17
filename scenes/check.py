@@ -121,6 +121,12 @@ for scene in json.load(open(os.path.join(ROOT, 'scenes', 'index.json'), encoding
         for key in ('unit', 'target'):
             if key in e and e[key] not in placed:
                 errors.append(f'{sid}: 出来事 {i + 1} の「{e[key]}」は置いたユニットのパイロットではありません')
+    if 'category' in scene and scene['category'] not in ('starter', 'robo', 'human', 'generic'):
+        errors.append(f'{sid}: category「{scene["category"]}」は starter/robo/human/generic のいずれかにしてください')
+    if 'playstyle' in scene and scene['playstyle'] not in ('standard', 'defend', 'reach', 'reinforce', 'boss'):
+        errors.append(f'{sid}: playstyle「{scene["playstyle"]}」は standard/defend/reach/reinforce/boss のいずれかにしてください')
+    if 'difficulty' in scene and scene['difficulty'] not in ('easy', 'normal', 'hard'):
+        errors.append(f'{sid}: difficulty「{scene["difficulty"]}」は easy/normal/hard のいずれかにしてください')
 
 for e in errors:
     print(f'::error::{e}')

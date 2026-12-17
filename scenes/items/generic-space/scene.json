@@ -1,0 +1,48 @@
+{
+  "id": "generic-space",
+  "title": "宇宙空間",
+  "description": "残骸が漂うだけの宙域（20×15。どの作品でも）",
+  "tags": [
+    "汎用",
+    "宇宙"
+  ],
+  "allies": [
+    {
+      "x": 3,
+      "y": 7
+    },
+    {
+      "x": 3,
+      "y": 8
+    },
+    {
+      "x": 2,
+      "y": 6
+    },
+    {
+      "x": 2,
+      "y": 9
+    }
+  ],
+  "enemies": [
+    {
+      "x": 17,
+      "y": 7
+    },
+    {
+      "x": 18,
+      "y": 8
+    },
+    {
+      "x": 18,
+      "y": 6
+    },
+    {
+      "x": 19,
+      "y": 9
+    }
+  ],
+  "category": "generic",
+  "playstyle": "standard",
+  "difficulty": "normal"
+}

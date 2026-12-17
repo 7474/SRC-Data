@@ -1,0 +1,48 @@
+{
+  "id": "generic-mountain-pass",
+  "title": "山あいの峠",
+  "description": "山にはさまれた峠道を奪い合う（20×15。どの作品でも）",
+  "tags": [
+    "汎用",
+    "山岳"
+  ],
+  "allies": [
+    {
+      "x": 3,
+      "y": 7
+    },
+    {
+      "x": 2,
+      "y": 8
+    },
+    {
+      "x": 2,
+      "y": 6
+    },
+    {
+      "x": 4,
+      "y": 8
+    }
+  ],
+  "enemies": [
+    {
+      "x": 18,
+      "y": 7
+    },
+    {
+      "x": 19,
+      "y": 6
+    },
+    {
+      "x": 19,
+      "y": 8
+    },
+    {
+      "x": 17,
+      "y": 8
+    }
+  ],
+  "category": "generic",
+  "playstyle": "standard",
+  "difficulty": "normal"
+}

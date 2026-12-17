@@ -1,0 +1,48 @@
+{
+  "id": "generic-city",
+  "title": "市街地",
+  "description": "ビル街を挟んで向かい合う（20×15。どの作品でも）",
+  "tags": [
+    "汎用",
+    "市街地"
+  ],
+  "allies": [
+    {
+      "x": 2,
+      "y": 8
+    },
+    {
+      "x": 3,
+      "y": 7
+    },
+    {
+      "x": 3,
+      "y": 9
+    },
+    {
+      "x": 1,
+      "y": 8
+    }
+  ],
+  "enemies": [
+    {
+      "x": 19,
+      "y": 8
+    },
+    {
+      "x": 18,
+      "y": 7
+    },
+    {
+      "x": 18,
+      "y": 9
+    },
+    {
+      "x": 20,
+      "y": 8
+    }
+  ],
+  "category": "generic",
+  "playstyle": "standard",
+  "difficulty": "normal"
+}
